@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>14 Şubat 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-image: url("https://www.transparenttextures.com/patterns/hearts.png");
+      background-color: pink;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .kutu {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      background-color: #ff4d88;
+      color: white;
+      cursor: pointer;
+    }
+
+    button + button {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="kutu">
+    <h1>Seni çok seviyorum ❤️</h1>
+    <p>Bu siteyi senin için yaptım</p>
+
+    <!-- Mesaj Butonu -->
+    <button onclick="mesaj()">Mesajı Göster 💌</button>
+
+    <!-- Müzik Butonu -->
+    <button onclick="muzikAc()">Müziği Aç 🎵</button>
+  </div>
+
+  <script>
+    function mesaj() {
+      alert("İyi ki varsın 💖 14 Şubatımız kutlu olsun haytımın anlamı senı cok seviyorum ");
+    }
+
+    function muzikAc() {
+      window.open("https://youtu.be/ea-iYTl_teA", "_blank");
+    }
+  </script>
+</body>
+</html>
